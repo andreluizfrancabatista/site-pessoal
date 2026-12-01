@@ -3,9 +3,9 @@
     "url": "https://andrebatista.dev.br",
     "email": "andreluiz@iftm.edu.br",
     "links": {
-        "cvPdf": "",
-        "lattes": "",
-        "linkedin": "",
+        "cvPdf": "/files/CV_Andre_Batista.pdf",
+        "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6730030915781776",
+        "linkedin": "https://www.linkedin.com/in/dr-andre-luiz-franca-batista/",
         "orcid": "https://orcid.org/0000-0003-3225-8359",
         "github": "https://github.com/andreluizfrancabatista"
     }
