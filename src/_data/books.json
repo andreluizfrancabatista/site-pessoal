@@ -1,0 +1,28 @@
+[
+    {
+        "title": "Ensino de Computação e Sociedade, v. 1: fundamentos, dimensões e tecnologias",
+        "author": "André L. F. Batista",
+        "year": "2027",
+        "isbn": "978-65-02-53667-4",
+        "doi": "10.5281/zenodo.24610139",
+        "language": { "pt": "Português", "en": "Portuguese" },
+        "cover": "",
+        "description": {
+            "pt": "Fundamentos, dimensões e tecnologias para a disciplina de Computação e Sociedade, escrito a partir das minhas notas de aula no IFTM.",
+            "en": "Foundations, dimensions and technologies for the Computing and Society course, based on my lecture notes at IFTM."
+        }
+    },
+    {
+        "title": "Ensino de Computação e Sociedade, v. 2: estudos de caso",
+        "author": "André L. F. Batista",
+        "year": "2027",
+        "isbn": "978-65-02-53646-9",
+        "doi": "10.5281/zenodo.24610212",
+        "language": { "pt": "Português", "en": "Portuguese" },
+        "cover": "",
+        "description": {
+            "pt": "Estudos de caso para o professor aplicar em sala de aula, com debates sobre o impacto da Computação na sociedade.",
+            "en": "Case studies for classroom use, with debates on the impact of computing on society."
+        }
+    }
+]

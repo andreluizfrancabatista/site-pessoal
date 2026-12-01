@@ -161,3 +161,250 @@ footer {
         padding: 1.5rem;
     }
 }
+
+/* =====================================================
+   v2 - Navegação, idiomas, livros, aplicações, CV
+   ===================================================== */
+
+a {
+    color: var(--primary-color);
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+header h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.lang-switch {
+    flex-shrink: 0;
+    margin-top: 0.5rem;
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background-color: var(--card-color);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.lang-switch:hover {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.main-nav a {
+    padding: 0.4rem 0.9rem;
+    border-radius: var(--radius);
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    background-color: #f1f5f9;
+    color: var(--text-color);
+}
+
+.main-nav a[aria-current="page"] {
+    background-color: rgba(37, 99, 235, 0.08);
+    color: var(--primary-color);
+}
+
+main p + p {
+    margin-top: 0.8rem;
+}
+
+/* Cards de navegação (Início) */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.link-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 1.2rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--text-color);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.link-card span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.link-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Botões */
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.55rem 1.2rem;
+    border-radius: var(--radius);
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #1d4ed8;
+}
+
+.button--disabled,
+.button--disabled:hover {
+    background-color: #f1f5f9;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    cursor: default;
+}
+
+/* Livros */
+.item-card {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.item-body {
+    flex: 1;
+}
+
+.book-cover {
+    width: 120px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    box-shadow: var(--shadow-sm);
+}
+
+.book-cover--placeholder {
+    aspect-ratio: 148 / 210; /* proporção A5 */
+    display: flex;
+    align-items: center;
+    padding: 0.8rem;
+    background: linear-gradient(160deg, var(--primary-color), var(--secondary-color));
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.meta {
+    list-style: none;
+    margin-top: 0.8rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.meta li {
+    padding: 0.1rem 0;
+}
+
+/* Aplicações */
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.app-grid .app-card {
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-card .button,
+.app-card .button--disabled {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.app-card p {
+    margin-bottom: 1rem;
+}
+
+.app-card--placeholder {
+    background-color: transparent !important;
+    border-style: dashed !important;
+    box-shadow: none !important;
+    justify-content: center;
+    text-align: center;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.tag {
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background-color: #f1f5f9;
+    border: 1px solid var(--border-color);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+/* CV */
+.link-list {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.link-list li {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.link-list li:last-child {
+    border-bottom: none;
+}
+
+.link-list a {
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.muted {
+    color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+    .item-card {
+        flex-direction: column;
+    }
+
+    .book-cover {
+        width: 100px;
+    }
+}

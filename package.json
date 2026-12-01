@@ -1,0 +1,14 @@
+{
+  "name": "site-pessoal",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Site pessoal de André L. F. Batista - andrebatista.dev.br",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

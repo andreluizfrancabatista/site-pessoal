@@ -1,0 +1,110 @@
+{
+    "pt": {
+        "htmlLang": "pt-BR",
+        "switchTo": "en",
+        "switchLabel": "English",
+        "subtitle": "Professor de Ciência da Computação | Desenvolvedor",
+        "nav": { "home": "Início", "books": "Livros", "apps": "Aplicações", "cv": "CV" },
+        "home": {
+            "title": "Professor & Desenvolvedor",
+            "description": "André L. F. Batista - Professor de Ciência da Computação no IFTM | Ensino de programação, IA na educação e desenvolvimento web.",
+            "aboutTitle": "Sobre mim",
+            "about": [
+                "Professor de Ciência da Computação no Instituto Federal do Triângulo Mineiro (IFTM), campus Ituiutaba, desde 2010. Doutor em Educação Científica e Tecnológica pela UFSC.",
+                "Atualmente sou professor visitante no Department of Engineering Education da University at Buffalo (EUA). Pesquiso o ensino de programação, a inteligência artificial na educação e as tecnologias educacionais."
+            ],
+            "exploreTitle": "Explore",
+            "cards": {
+                "books": "Livros didáticos em PDF, com acesso aberto.",
+                "apps": "Aplicações web e jogos educacionais que desenvolvi.",
+                "cv": "Currículo, Lattes e LinkedIn."
+            },
+            "areasTitle": "Áreas de atuação",
+            "areas": ["Ensino de programação", "IA na educação", "Tecnologia educacional", "Desenvolvimento web", "Ciência de dados", "Computação e sociedade"]
+        },
+        "books": {
+            "title": "Livros",
+            "description": "Livros de André L. F. Batista disponíveis para download.",
+            "intro": "Livros que escrevi, disponíveis gratuitamente em PDF pelo Zenodo.",
+            "download": "Baixar PDF (Zenodo)",
+            "language": "Idioma",
+            "empty": "Em breve."
+        },
+        "apps": {
+            "title": "Aplicações",
+            "description": "Aplicações web e jogos educacionais desenvolvidos por André L. F. Batista.",
+            "intro": "Aplicações web e jogos educacionais que desenvolvi e mantenho no ar.",
+            "open": "Abrir aplicação",
+            "soon": "Link em breve",
+            "moreTitle": "Mais aplicações em breve",
+            "moreText": "Novos projetos serão adicionados aqui."
+        },
+        "cv": {
+            "title": "Currículo",
+            "description": "Currículo de André L. F. Batista: PDF, Lattes, LinkedIn e ORCID.",
+            "intro": "Escolha o formato que preferir.",
+            "pdf": "Currículo em PDF",
+            "lattes": "Currículo Lattes",
+            "linkedin": "LinkedIn",
+            "orcid": "ORCID",
+            "github": "GitHub",
+            "contactTitle": "Contato",
+            "unavailable": "em breve"
+        },
+        "footer": "Todos os direitos reservados."
+    },
+    "en": {
+        "htmlLang": "en",
+        "switchTo": "pt",
+        "switchLabel": "Português",
+        "subtitle": "Computer Science Professor | Developer",
+        "nav": { "home": "Home", "books": "Books", "apps": "Apps", "cv": "CV" },
+        "home": {
+            "title": "Professor & Developer",
+            "description": "André L. F. Batista - Computer Science Professor at IFTM (Brazil) | Programming education, AI in education and web development.",
+            "aboutTitle": "About me",
+            "about": [
+                "Computer Science Professor at the Federal Institute of Triângulo Mineiro (IFTM), Ituiutaba campus, Brazil, since 2010. Ph.D. in Scientific and Technological Education from the Federal University of Santa Catarina (UFSC).",
+                "I am currently a Visiting Scholar at the Department of Engineering Education, University at Buffalo (USA). My research focuses on programming education, artificial intelligence in education, and educational technology."
+            ],
+            "exploreTitle": "Explore",
+            "cards": {
+                "books": "Textbooks available as open-access PDFs.",
+                "apps": "Web applications and educational games I have built.",
+                "cv": "Curriculum vitae, Lattes and LinkedIn."
+            },
+            "areasTitle": "Areas of work",
+            "areas": ["Programming education", "AI in education", "Educational technology", "Web development", "Data science", "Computing and society"]
+        },
+        "books": {
+            "title": "Books",
+            "description": "Books by André L. F. Batista available for download.",
+            "intro": "Books I have written, freely available as PDFs on Zenodo.",
+            "download": "Download PDF (Zenodo)",
+            "language": "Language",
+            "empty": "Coming soon."
+        },
+        "apps": {
+            "title": "Apps",
+            "description": "Web applications and educational games developed by André L. F. Batista.",
+            "intro": "Web applications and educational games I have built and maintain online.",
+            "open": "Open app",
+            "soon": "Link coming soon",
+            "moreTitle": "More apps coming soon",
+            "moreText": "New projects will be added here."
+        },
+        "cv": {
+            "title": "Curriculum Vitae",
+            "description": "Curriculum vitae of André L. F. Batista: PDF, Lattes, LinkedIn and ORCID.",
+            "intro": "Choose the format you prefer.",
+            "pdf": "CV (PDF)",
+            "lattes": "Lattes CV (Brazilian academic CV)",
+            "linkedin": "LinkedIn",
+            "orcid": "ORCID",
+            "github": "GitHub",
+            "contactTitle": "Contact",
+            "unavailable": "coming soon"
+        },
+        "footer": "All rights reserved."
+    }
+}

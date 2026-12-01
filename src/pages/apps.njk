@@ -1,0 +1,38 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+pageKey: apps
+layout: base.njk
+permalink: "{{ routes[pageKey][lang] }}"
+---
+{%- set t = i18n[lang] -%}
+<section>
+    <h2>{{ t.apps.title }}</h2>
+    <p>{{ t.apps.intro }}</p>
+</section>
+
+<div class="app-grid">
+    {%- for app in apps %}
+    <section class="app-card">
+        <h3>{{ app.name }}</h3>
+        <p>{{ app.description[lang] }}</p>
+        {%- if app.tags %}
+        <div class="tags">
+            {%- for tag in app.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+        </div>
+        {%- endif %}
+        {%- if app.url %}
+        <a class="button" href="{{ app.url }}">{{ t.apps.open }}</a>
+        {%- else %}
+        <span class="button button--disabled">{{ t.apps.soon }}</span>
+        {%- endif %}
+    </section>
+    {%- endfor %}
+
+    <section class="app-card app-card--placeholder">
+        <h3>{{ t.apps.moreTitle }}</h3>
+        <p>{{ t.apps.moreText }}</p>
+    </section>
+</div>
