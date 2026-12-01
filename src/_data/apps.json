@@ -1,0 +1,11 @@
+[
+    {
+        "name": "SQL Planet",
+        "url": "",
+        "tags": ["SQL", "Game", "Docker"],
+        "description": {
+            "pt": "Jogo educacional para o ensino de SQL.",
+            "en": "An educational game for teaching SQL."
+        }
+    }
+]

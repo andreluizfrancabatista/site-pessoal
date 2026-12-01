@@ -30,3 +30,5 @@ desktop.ini
 *.log
 logs/
 EOF
+# Saída do Eleventy
+_site/

@@ -1,0 +1,38 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+pageKey: cv
+layout: base.njk
+permalink: "{{ routes[pageKey][lang] }}"
+---
+{%- set t = i18n[lang] -%}
+{%- set L = site.links -%}
+<section>
+    <h2>{{ t.cv.title }}</h2>
+    <p>{{ t.cv.intro }}</p>
+
+    <ul class="link-list">
+        {%- for item in [
+            { key: "pdf",      url: L.cvPdf },
+            { key: "lattes",   url: L.lattes },
+            { key: "linkedin", url: L.linkedin },
+            { key: "orcid",    url: L.orcid },
+            { key: "github",   url: L.github }
+        ] %}
+        <li>
+            {%- if item.url %}
+            <a href="{{ item.url }}" target="_blank" rel="noopener">{{ t.cv[item.key] }} &rarr;</a>
+            {%- else %}
+            <span class="muted">{{ t.cv[item.key] }} ({{ t.cv.unavailable }})</span>
+            {%- endif %}
+        </li>
+        {%- endfor %}
+    </ul>
+</section>
+
+<section>
+    <h3>{{ t.cv.contactTitle }}</h3>
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+</section>

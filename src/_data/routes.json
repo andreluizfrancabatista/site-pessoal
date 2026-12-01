@@ -1,0 +1,6 @@
+{
+    "home":  { "pt": "/",        "en": "/en/" },
+    "books": { "pt": "/livros/", "en": "/en/books/" },
+    "apps":  { "pt": "/apps/",   "en": "/en/apps/" },
+    "cv":    { "pt": "/cv/",     "en": "/en/cv/" }
+}

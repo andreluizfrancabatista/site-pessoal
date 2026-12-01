@@ -5,50 +5,58 @@ on:
     branches: [ main ]
   workflow_dispatch:  # Permite executar manualmente
 
+# Evita dois deploys simultâneos
+concurrency:
+  group: deploy-vps
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    
+
     steps:
     - name: 🚚 Checkout Repository
       uses: actions/checkout@v4
-    
+
     - name: 📝 Display Deploy Info
       run: |
         echo "🚀 Iniciando deploy para andrebatista.dev.br"
         echo "📦 Branch: ${{ github.ref_name }}"
         echo "👤 Author: ${{ github.actor }}"
         echo "📅 Timestamp: $(date)"
-    
+
+    - name: 🟢 Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: 22
+        cache: npm
+
+    - name: 🏗️ Build (Eleventy)
+      run: |
+        npm ci
+        npm run build
+        echo "📄 Arquivos gerados: $(find _site -type f | wc -l)"
+
     - name: 🔑 Setup SSH Key
       run: |
         mkdir -p ~/.ssh
         echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
         chmod 600 ~/.ssh/deploy_key
         ssh-keyscan -H ${{ secrets.SSH_HOST }} >> ~/.ssh/known_hosts
-    
+
     - name: 🧪 Test SSH Connection
       run: |
-        ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "echo '✅ SSH connection successful'"
-    
-    - name: 🗑️ Clean Remote Directory
-      run: |
-        ssh -i ~/.ssh/deploy_key ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "
-          rm -rf /var/www/andre-batista/public/*
-          echo '🗑️ Remote directory cleaned'
-        "
-    
+        ssh -i ~/.ssh/deploy_key ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "echo '✅ SSH connection successful'"
+
+    # O rsync com --delete já remove do servidor o que saiu do site,
+    # e envia apenas os arquivos que mudaram (sem tirar o site do ar).
     - name: 📤 Deploy Files to VPS
       run: |
         rsync -avz --delete \
-          -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no" \
-          --exclude='.git' \
-          --exclude='.github' \
-          --exclude='README.md' \
-          --exclude='.gitignore' \
-          ./ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/var/www/andre-batista/public/
+          -e "ssh -i ~/.ssh/deploy_key" \
+          ./_site/ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/var/www/andre-batista/public/
         echo '📤 Files transferred successfully'
-    
+
     - name: 🔧 Set Permissions
       run: |
         ssh -i ~/.ssh/deploy_key ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "
@@ -57,7 +65,7 @@ jobs:
           find /var/www/andre-batista/public/ -type f -exec chmod 644 {} \;
           echo '🔧 Permissions set correctly'
         "
-    
+
     - name: ✅ Verify Deployment
       run: |
         ssh -i ~/.ssh/deploy_key ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "
@@ -67,7 +75,7 @@ jobs:
           echo '   Disk usage: \$(du -sh /var/www/andre-batista/public/ | cut -f1)'
           echo '✅ Deployment completed successfully!'
         "
-    
+
     - name: 🌐 Display Access URL
       run: |
         echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

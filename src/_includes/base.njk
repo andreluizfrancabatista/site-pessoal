@@ -1,0 +1,48 @@
+{%- set t = i18n[lang] -%}
+{%- set other = t.switchTo -%}
+<!DOCTYPE html>
+<html lang="{{ t.htmlLang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ t[pageKey].description }}">
+    <meta name="author" content="{{ site.name }}">
+
+    <title>{{ t[pageKey].title }} | {{ site.name }}</title>
+
+    <link rel="canonical" href="{{ site.url }}{{ routes[pageKey][lang] }}">
+    {%- for l in languages %}
+    <link rel="alternate" hreflang="{{ i18n[l].htmlLang }}" href="{{ site.url }}{{ routes[pageKey][l] }}">
+    {%- endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ routes[pageKey].pt }}">
+
+    <link rel="stylesheet" href="/css/style-tech-academy.css">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1><a href="{{ routes.home[lang] }}">{{ site.name }}</a></h1>
+                <a class="lang-switch" href="{{ routes[pageKey][other] }}" hreflang="{{ i18n[other].htmlLang }}" lang="{{ i18n[other].htmlLang }}">{{ t.switchLabel }}</a>
+            </div>
+            <p class="subtitle">{{ t.subtitle }}</p>
+            <nav class="main-nav">
+                {%- for key in ["home", "books", "apps", "cv"] %}
+                <a href="{{ routes[key][lang] }}"{% if key == pageKey %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
+                {%- endfor %}
+            </nav>
+        </header>
+
+        <main>
+{{ content | safe }}
+        </main>
+
+        <footer>
+            <p>&copy; {{ build.year }} {{ site.name }} | andrebatista.dev.br | {{ t.footer }}</p>
+        </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
