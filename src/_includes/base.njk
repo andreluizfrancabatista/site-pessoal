@@ -16,7 +16,7 @@
     {%- endfor %}
     <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ routes[pageKey].pt }}">
 
-    <link rel="stylesheet" href="/css/style-tech-academy.css">
+    <link rel="stylesheet" href="/css/style-tech-academy.css?v={{ build.version }}">
     <link rel="icon" type="image/png" href="/images/favicon.png">
 </head>
 <body>
@@ -43,6 +43,6 @@
         </footer>
     </div>
 
-    <script src="/js/script.js"></script>
+    <script src="/js/script.js?v={{ build.version }}"></script>
 </body>
 </html>
