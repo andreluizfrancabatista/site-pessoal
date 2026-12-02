@@ -19,6 +19,9 @@
     <link rel="stylesheet" href="/css/style-tech-academy.css?v={{ build.version }}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="icon" type="image/png" href="/images/favicon.png">
+    {%- if site.umamiId %}
+        <script defer src="https://stats.andrebatista.dev.br/script.js" data-website-id="{{ site.umamiId }}"></script>
+    {%- endif %}
 </head>
 <body>
     <div class="container">
