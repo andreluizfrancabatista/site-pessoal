@@ -1,8 +1,26 @@
 [
     {
+        "name": "Horários Escolares",
+        "url": "/horarios-escolares/",
+        "tags": [
+            "React",
+            "FastAPI",
+            "PostgreSQL",
+            "OR-Tools"
+        ],
+        "description": {
+            "pt": "Gestão e geração automática de horários de aulas: semestres, turmas, disciplinas, professores e salas, com um otimizador que respeita a disponibilidade dos professores.",
+            "en": "Class schedule management and automatic timetable generation: semesters, classes, courses, teachers and rooms, with a solver that respects teacher availability."
+        }
+    },
+    {
         "name": "SQL Planet",
         "url": "",
-        "tags": ["SQL", "Game", "Docker"],
+        "tags": [
+            "SQL",
+            "Game",
+            "Docker"
+        ],
         "description": {
             "pt": "Jogo educacional para o ensino de SQL.",
             "en": "An educational game for teaching SQL."
