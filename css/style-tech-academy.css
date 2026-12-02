@@ -408,3 +408,21 @@ main p + p {
         width: 100px;
     }
 }
+.link-list i {
+    width: 1.4em;
+    text-align: center;
+    margin-right: 0.4rem;
+    color: var(--primary-color);
+}
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.lang-flag {
+    width: 1.1em;
+    height: 1.1em;
+    border-radius: 50%;
+    object-fit: cover;
+}

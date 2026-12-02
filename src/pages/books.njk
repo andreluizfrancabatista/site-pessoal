@@ -8,11 +8,12 @@ layout: base.njk
 permalink: "{{ routes[pageKey][lang] }}"
 ---
 {%- set t = i18n[lang] -%}
+{#
 <section>
     <h2>{{ t.books.title }}</h2>
     <p>{{ t.books.intro }}</p>
 </section>
-
+#}
 {%- for book in books %}
 <section class="item-card">
     {%- if book.cover %}

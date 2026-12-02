@@ -15,17 +15,17 @@ permalink: "{{ routes[pageKey][lang] }}"
 
     <ul class="link-list">
         {%- for item in [
-            { key: "pdf",      url: L.cvPdf },
-            { key: "lattes",   url: L.lattes },
-            { key: "linkedin", url: L.linkedin },
-            { key: "orcid",    url: L.orcid },
-            { key: "github",   url: L.github }
+            { key: "pdf",      url: L.cvPdf,    icon: "fa-solid fa-file-pdf" },
+            { key: "lattes",   url: L.lattes,   icon: "fa-solid fa-graduation-cap" },
+            { key: "linkedin", url: L.linkedin, icon: "fa-brands fa-linkedin" },
+            { key: "orcid",    url: L.orcid,    icon: "fa-brands fa-orcid" },
+            { key: "github",   url: L.github,   icon: "fa-brands fa-github" }
         ] %}
         <li>
             {%- if item.url %}
-            <a href="{{ item.url }}" target="_blank" rel="noopener">{{ t.cv[item.key] }} &rarr;</a>
+            <a href="{{ item.url }}" target="_blank" rel="noopener"><i class="{{ item.icon }}" aria-hidden="true"></i> {{ t.cv[item.key] }} </a>
             {%- else %}
-            <span class="muted">{{ t.cv[item.key] }} ({{ t.cv.unavailable }})</span>
+            <span class="muted"><i class="{{ item.icon }}" aria-hidden="true"></i> {{ t.cv[item.key] }} ({{ t.cv.unavailable }})</span>
             {%- endif %}
         </li>
         {%- endfor %}
@@ -34,5 +34,5 @@ permalink: "{{ routes[pageKey][lang] }}"
 
 <section>
     <h3>{{ t.cv.contactTitle }}</h3>
-    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p> <code> {{ site.email }} </code> </p>
 </section>

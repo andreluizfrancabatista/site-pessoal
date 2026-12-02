@@ -6,7 +6,7 @@
         "isbn": "978-65-02-53667-4",
         "doi": "10.5281/zenodo.24610139",
         "language": { "pt": "Português", "en": "Portuguese" },
-        "cover": "",
+        "cover": "/images/capa_ensino_sociedade_01.png",
         "description": {
             "pt": "Fundamentos, dimensões e tecnologias para a disciplina de Computação e Sociedade, escrito a partir das minhas notas de aula no IFTM.",
             "en": "Foundations, dimensions and technologies for the Computing and Society course, based on my lecture notes at IFTM."
@@ -19,10 +19,36 @@
         "isbn": "978-65-02-53646-9",
         "doi": "10.5281/zenodo.24610212",
         "language": { "pt": "Português", "en": "Portuguese" },
-        "cover": "",
+        "cover": "/images/capa_ensino_sociedade_02.png",
         "description": {
             "pt": "Estudos de caso para o professor aplicar em sala de aula, com debates sobre o impacto da Computação na sociedade.",
             "en": "Case studies for classroom use, with debates on the impact of computing on society."
+        }
+    },
+    {
+        "title": "Pesquisa em Movimento - Produção Científica do IFTM Campus Ituiutaba - Volume I",
+        "author": "Jacson H. I. Ferreira, André L. F. Batista, Leandro K. Takao, Gustavo P. Dayrell, Henrique A. Sobreira, Ricardo O. M. Junior, Rogério C. Angelo",
+        "year": "2026",
+        "isbn": "978-65-0235817-7",
+        "doi": "10.5281/zenodo.24632224",
+        "language": { "pt": "Português", "en": "Portuguese" },
+        "cover": "/images/capa_pesquisa_em_movimento.png",
+        "description": {
+            "pt": "Compêndio de pesquisas desenvolvidas por estudantes, servidores e servidoras de diferentes áreas do conhecimento, refletindo a diversidade temática, metodológica e científica presente no IFTM campus Ituiutaba.",
+            "en": "A compendium of research conducted by students and staff from various fields of knowledge, reflecting the thematic, methodological, and scientific diversity present at the IFTM Ituiutaba campus."
+        }
+    },
+    {
+        "title": "Memórias do IFTM Campus Ituiutaba: celebrando 15 anos de história",
+        "author": "André L. F. Batista, Ricardo O. M. Junior, Franciele C. Ferreira, Marielle K. C. P. Castanheira",
+        "year": "2025",
+        "isbn": "978-65-01-32987-1",
+        "doi": "10.5281/zenodo.24641843",
+        "language": { "pt": "Português", "en": "Portuguese" },
+        "cover": "/images/capa_memorias_15_anos.png",
+        "description": {
+            "pt": "Relatos de experiências de ensino, pesquisa e extensão que refletem a essência do IFTM campus Ituiutaba.",
+            "en": "Accounts of teaching, research, and outreach experiences that reflect the essence of the IFTM Ituiutaba campus."
         }
     }
 ]

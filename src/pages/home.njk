@@ -14,7 +14,7 @@ permalink: "{{ routes[pageKey][lang] }}"
     <p>{{ p }}</p>
     {%- endfor %}
 </section>
-
+{#
 <section>
     <h3>{{ t.home.exploreTitle }}</h3>
     <div class="card-grid">
@@ -26,12 +26,19 @@ permalink: "{{ routes[pageKey][lang] }}"
         {%- endfor %}
     </div>
 </section>
-
+#}
 <section class="tech-stack">
     <h3>{{ t.home.areasTitle }}</h3>
+    {# 
     <div class="tech-grid">
         {%- for area in t.home.areas %}
         <span class="tech-item">{{ area }}</span>
         {%- endfor %}
     </div>
+    #}
+    <p>
+    {%- for p in t.home.areas %}
+    <span>{{ p }}{{ "." if loop.last else ", " }}</span>
+    {%- endfor %}
+    </p>
 </section>

@@ -17,6 +17,7 @@
     <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ routes[pageKey].pt }}">
 
     <link rel="stylesheet" href="/css/style-tech-academy.css?v={{ build.version }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="icon" type="image/png" href="/images/favicon.png">
 </head>
 <body>
@@ -24,7 +25,7 @@
         <header>
             <div class="header-top">
                 <h1><a href="{{ routes.home[lang] }}">{{ site.name }}</a></h1>
-                <a class="lang-switch" href="{{ routes[pageKey][other] }}" hreflang="{{ i18n[other].htmlLang }}" lang="{{ i18n[other].htmlLang }}">{{ t.switchLabel }}</a>
+                <a class="lang-switch" href="{{ routes[pageKey][other] }}" hreflang="{{ i18n[other].htmlLang }}" lang="{{ i18n[other].htmlLang }}"><img class="lang-flag" src="{{ t.switchFlag }}" alt="" aria-hidden="true">{{ t.switchLabel }}</a>
             </div>
             <p class="subtitle">{{ t.subtitle }}</p>
             <nav class="main-nav">
@@ -39,7 +40,9 @@
         </main>
 
         <footer>
-            <p>&copy; {{ build.year }} {{ site.name }} | andrebatista.dev.br | {{ t.footer }}</p>
+            <p>&copy; {{ build.year }} {{ site.name }} </p>
+            <p> andrebatista.dev.br </p>
+            <p> {{ t.footer }} </p>
         </footer>
     </div>
 

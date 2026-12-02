@@ -3,15 +3,15 @@
         "htmlLang": "pt-BR",
         "switchTo": "en",
         "switchLabel": "English",
-        "subtitle": "Professor de Ciência da Computação | Desenvolvedor",
+        "switchFlag": "/images/us.png",
+        "subtitle": "Professor de Ciência da Computação | Pesquisador",
         "nav": { "home": "Início", "books": "Livros", "apps": "Aplicações", "cv": "CV" },
         "home": {
-            "title": "Professor & Desenvolvedor",
+            "title": "Início",
             "description": "André L. F. Batista - Professor de Ciência da Computação no IFTM | Ensino de programação, IA na educação e desenvolvimento web.",
             "aboutTitle": "Sobre mim",
             "about": [
-                "Professor de Ciência da Computação no Instituto Federal do Triângulo Mineiro (IFTM), campus Ituiutaba, desde 2010. Doutor em Educação Científica e Tecnológica pela UFSC.",
-                "Atualmente sou professor visitante no Department of Engineering Education da University at Buffalo (EUA). Pesquiso o ensino de programação, a inteligência artificial na educação e as tecnologias educacionais."
+                "Professor do Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro (IFTM). Doutor em Educação Científica e Tecnológica pela Universidade Federal de Santa Catarina (2017). Mestre em Engenharia de Sistemas pela Universidade Federal de Lavras (2009). Bacharel em Ciência da Computação pela Universidade Federal de Lavras (2007)."
             ],
             "exploreTitle": "Explore",
             "cards": {
@@ -20,13 +20,13 @@
                 "cv": "Currículo, Lattes e LinkedIn."
             },
             "areasTitle": "Áreas de atuação",
-            "areas": ["Ensino de programação", "IA na educação", "Tecnologia educacional", "Desenvolvimento web", "Ciência de dados", "Computação e sociedade"]
+            "areas": ["Ensino de programação", "IA na educação", "Tecnologia educacional", "Desenvolvimento web", "Ciência de dados", "Computação e sociedade", "Inovação no agronegócio"]
         },
         "books": {
             "title": "Livros",
             "description": "Livros de André L. F. Batista disponíveis para download.",
             "intro": "Livros que escrevi, disponíveis gratuitamente em PDF pelo Zenodo.",
-            "download": "Baixar PDF (Zenodo)",
+            "download": "Baixar PDF",
             "language": "Idioma",
             "empty": "Em breve."
         },
@@ -42,7 +42,7 @@
         "cv": {
             "title": "Currículo",
             "description": "Currículo de André L. F. Batista: PDF, Lattes, LinkedIn e ORCID.",
-            "intro": "Escolha o formato que preferir.",
+            "intro": "",
             "pdf": "Currículo em PDF",
             "lattes": "Currículo Lattes",
             "linkedin": "LinkedIn",
@@ -51,21 +51,21 @@
             "contactTitle": "Contato",
             "unavailable": "em breve"
         },
-        "footer": "Todos os direitos reservados."
+        "footer": ""
     },
     "en": {
         "htmlLang": "en",
         "switchTo": "pt",
         "switchLabel": "Português",
-        "subtitle": "Computer Science Professor | Developer",
+        "switchFlag": "/images/br.png",
+        "subtitle": "Computer Science Professor | Researcher",
         "nav": { "home": "Home", "books": "Books", "apps": "Apps", "cv": "CV" },
         "home": {
-            "title": "Professor & Developer",
+            "title": "Home",
             "description": "André L. F. Batista - Computer Science Professor at IFTM (Brazil) | Programming education, AI in education and web development.",
             "aboutTitle": "About me",
             "about": [
-                "Computer Science Professor at the Federal Institute of Triângulo Mineiro (IFTM), Ituiutaba campus, Brazil, since 2010. Ph.D. in Scientific and Technological Education from the Federal University of Santa Catarina (UFSC).",
-                "I am currently a Visiting Scholar at the Department of Engineering Education, University at Buffalo (USA). My research focuses on programming education, artificial intelligence in education, and educational technology."
+                "Professor at Federal Institute of Education, Science, and Technology of the Triângulo Mineiro (IFTM). PhD in Scientific and Technological Education at Federal University of Santa Catarina (2017). Master in Systems Engineering at Federal University of Lavras (2009). Bachelor in Computer Science at Federal University of Lavras (2007)."
             ],
             "exploreTitle": "Explore",
             "cards": {
@@ -74,13 +74,13 @@
                 "cv": "Curriculum vitae, Lattes and LinkedIn."
             },
             "areasTitle": "Areas of work",
-            "areas": ["Programming education", "AI in education", "Educational technology", "Web development", "Data science", "Computing and society"]
+            "areas": ["Programming education", "AI in education", "Educational technology", "Web development", "Data science", "Computing and society", "Innovation in agribusiness"]
         },
         "books": {
             "title": "Books",
             "description": "Books by André L. F. Batista available for download.",
             "intro": "Books I have written, freely available as PDFs on Zenodo.",
-            "download": "Download PDF (Zenodo)",
+            "download": "Download PDF",
             "language": "Language",
             "empty": "Coming soon."
         },
@@ -96,7 +96,7 @@
         "cv": {
             "title": "Curriculum Vitae",
             "description": "Curriculum vitae of André L. F. Batista: PDF, Lattes, LinkedIn and ORCID.",
-            "intro": "Choose the format you prefer.",
+            "intro": "",
             "pdf": "CV (PDF)",
             "lattes": "Lattes CV (Brazilian academic CV)",
             "linkedin": "LinkedIn",
@@ -105,6 +105,6 @@
             "contactTitle": "Contact",
             "unavailable": "coming soon"
         },
-        "footer": "All rights reserved."
+        "footer": ""
     }
 }
