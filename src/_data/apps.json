@@ -25,5 +25,18 @@
             "pt": "Jogo educacional para o ensino de SQL.",
             "en": "An educational game for teaching SQL."
         }
+    },
+    {
+        "name": "Normaliza Aí",
+        "url": "/normaliza-ai/",
+        "tags": [
+            "Database",
+            "Game",
+            "Docker"
+        ],
+        "description": {
+            "pt": "Jogo educacional para o ensino de normalização de bancos de dados.",
+            "en": "An educational game for teaching database normalization."
+        }
     }
 ]
