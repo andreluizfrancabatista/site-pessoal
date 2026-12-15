@@ -1,5 +1,31 @@
 [
     {
+        "title": "Banco de Dados na prática: Consultas SQL com o jogo SQL Planet",
+        "author": "André L. F. Batista",
+        "year": "2027",
+        "isbn": "978-65-02-58731-7",
+        "doi": "10.5281/zenodo.25112312",
+        "language": { "pt": "Português", "en": "Portuguese" },
+        "cover": "/images/capa_consultas_sql.png",
+        "description": {
+            "pt": "Livro didático de consultas e manipulação de dados em SQL para o ensino técnico, integrado ao jogo educacional SQL Planet e escrito a partir das minhas aulas de Banco de Dados no IFTM.",
+            "en": "A textbook on SQL queries and data manipulation for technical education, integrated with the educational game SQL Planet and based on my Database classes at IFTM."
+        }
+    },
+    {
+        "title": "Banco de Dados na prática: Normalização com o jogo Normaliza Aí",
+        "author": "André L. F. Batista",
+        "year": "2027",
+        "isbn": "978-65-02-58786-7",
+        "doi": "10.5281/zenodo.25135167",
+        "language": { "pt": "Português", "en": "Portuguese" },
+        "cover": "/images/capa_normalizacao.png",
+        "description": {
+            "pt": "Livro didático de normalização de bancos de dados, da 1FN à FNBC, para o ensino técnico, integrado ao jogo educacional Normaliza Aí.",
+            "en": "A textbook on database normalization, from 1NF to BCNF, for technical education, integrated with the educational game Normaliza Aí."
+        }
+    },
+    {
         "title": "Ensino de Computação e Sociedade, v. 1: fundamentos, dimensões e tecnologias",
         "author": "André L. F. Batista",
         "year": "2027",
