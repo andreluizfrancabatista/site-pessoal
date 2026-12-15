@@ -38,5 +38,18 @@
             "pt": "Jogo educacional para o ensino de normalização de bancos de dados.",
             "en": "An educational game for teaching database normalization."
         }
+    },
+    {
+        "name": "Faxineiro de Dados",
+        "url": "/faxineiro-de-dados/",
+        "tags": [
+            "Python",
+            "Game",
+            "Docker"
+        ],
+        "description": {
+            "pt": "Jogo educacional para o ensino de limpeza de dados com pandas.",
+            "en": "An educational game for teaching data cleaning with pandas."
+        }
     }
 ]
