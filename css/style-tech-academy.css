@@ -350,6 +350,17 @@ main p + p {
     margin-bottom: 1rem;
 }
 
+/* Imagem opcional do card (campo "image" em src/_data/apps.json) */
+.app-card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 0.8rem;
+}
+
 .app-card--placeholder {
     background-color: transparent !important;
     border-style: dashed !important;

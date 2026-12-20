@@ -51,5 +51,20 @@
             "pt": "Jogo educacional para o ensino de limpeza de dados com pandas.",
             "en": "An educational game for teaching data cleaning with pandas."
         }
+    },
+    {
+        "name": "Liga da turma",
+        "url": "/liga-da-turma/",
+        "image": "/liga-da-turma/arte/card/liga-da-turma.webp",
+        "tags": [
+            "Python",
+            "Game",
+            "Multiplayer",
+            "Docker"
+        ],
+        "description": {
+            "pt": "Jogo educacional multiplayer para o ensino de Ciência de Dados.",
+            "en": "A multiplayer educational game for teaching data science."
+        }
     }
 ]
