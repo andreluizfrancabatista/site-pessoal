@@ -17,6 +17,9 @@ permalink: "{{ routes[pageKey][lang] }}"
 <div class="app-grid">
     {%- for app in apps %}
     <section class="app-card">
+        {%- if app.image %}
+        <img class="app-card__image" src="{{ app.image }}" alt="" loading="lazy" width="1200" height="630">
+        {%- endif %}
         <h3>{{ app.name }}</h3>
         <p>{{ app.description[lang] }}</p>
         {%- if app.tags %}
