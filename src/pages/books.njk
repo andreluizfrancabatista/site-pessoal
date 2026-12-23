@@ -15,7 +15,8 @@ permalink: "{{ routes[pageKey][lang] }}"
 </section>
 #}
 {%- for book in books %}
-<section class="item-card">
+{#- O id permite links diretos para cada livro, ex.: /livros/#sql-planet #}
+<section class="item-card" id="{{ book.id or (book.title | slugify) }}">
     {%- if book.cover %}
     <img class="book-cover" src="{{ book.cover }}" alt="{{ book.title }}">
     {%- else %}

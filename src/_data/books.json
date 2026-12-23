@@ -1,5 +1,6 @@
 [
     {
+        "id": "sql-planet",
         "title": "Banco de Dados na prática: Consultas SQL com o jogo SQL Planet",
         "author": "André L. F. Batista",
         "year": "2027",
@@ -13,6 +14,7 @@
         }
     },
     {
+        "id": "normaliza-ai",
         "title": "Banco de Dados na prática: Normalização com o jogo Normaliza Aí",
         "author": "André L. F. Batista",
         "year": "2027",
@@ -26,6 +28,7 @@
         }
     },
     {
+        "id": "computacao-e-sociedade-v1",
         "title": "Ensino de Computação e Sociedade, v. 1: fundamentos, dimensões e tecnologias",
         "author": "André L. F. Batista",
         "year": "2027",
@@ -39,6 +42,7 @@
         }
     },
     {
+        "id": "computacao-e-sociedade-v2",
         "title": "Ensino de Computação e Sociedade, v. 2: estudos de caso",
         "author": "André L. F. Batista",
         "year": "2027",
@@ -52,6 +56,7 @@
         }
     },
     {
+        "id": "pesquisa-em-movimento-v1",
         "title": "Pesquisa em Movimento - Produção Científica do IFTM Campus Ituiutaba - Volume I",
         "author": "Jacson H. I. Ferreira, André L. F. Batista, Leandro K. Takao, Gustavo P. Dayrell, Henrique A. Sobreira, Ricardo O. M. Junior, Rogério C. Angelo",
         "year": "2026",
@@ -65,6 +70,7 @@
         }
     },
     {
+        "id": "memorias-iftm-ituiutaba",
         "title": "Memórias do IFTM Campus Ituiutaba: celebrando 15 anos de história",
         "author": "André L. F. Batista, Ricardo O. M. Junior, Franciele C. Ferreira, Marielle K. C. P. Castanheira",
         "year": "2025",

@@ -292,6 +292,15 @@ main p + p {
     align-items: flex-start;
 }
 
+/* Link direto para um livro (ex.: /livros/#sql-planet): deixa um respiro no topo e destaca o card */
+.item-card {
+    scroll-margin-top: 1.5rem;
+}
+
+.item-card:target {
+    box-shadow: 0 0 0 2px var(--primary-color);
+}
+
 .item-body {
     flex: 1;
 }
